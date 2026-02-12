@@ -21,6 +21,8 @@ header {
   padding: 5px;
   z-index: 999;
   opacity: 0.96;
+  position: fixed;
+  width: 100%;
 }
 
 nav {
@@ -244,7 +246,9 @@ padding: 10px;
 }
 
 .left-info {
+width: 40%;
  margin: 20px 20px;
+ padding: 20px;
 }
 
 .third-section h3 {
@@ -291,68 +295,10 @@ padding: 10px;
 }
 
 .right-image {
-  width: 800px;
+  width: 40%;
   height: 500px;
-  margin-right: 20px;
-  position: relative;
-}
-
-.big-right {
-  height: 250px;
-  width: 300px;
   background-image: url(./images/Investing-in-innovations-key-to-transforming-African-food-systems-2021-1.jpg);
   background-position: center;
   background-size:cover;
-  border-top-left-radius: 2%;
-  border-top-right-radius: 2%;
-  border-bottom-right-radius: 2%;
-position: absolute;
-right: 10%;
-top: 0px;
-border: solid #ffb700;
-}
-
-.big-left {
-  height: 200px;
-  width: 200px;
-  background-image: url(./images/Investing-in-innovations-key-to-transforming-African-food-systems-2021-1.jpg);
-  background-position: center;
-  background-size:cover;
-  border-top-left-radius: 2%;
-  border-top-right-radius: 2%;
-  border-bottom-left-radius: 2%;
-position: absolute;
-left: 27%;
-top: 9%;
-border: solid #ffb700;
-}
-
-.big-bottom-left {
-  height: 250px;
-  width: 350px;
-  background-image: url(./images/Investing-in-innovations-key-to-transforming-African-food-systems-2021-1.jpg);
-  background-position: center;
-  background-size:cover;
-  border-bottom-left-radius: 2%;
-  border-top-left-radius: 2%;
-  border-bottom-right-radius: 2%;
-position: absolute;
-left: 8%;
-bottom: 0px;
-border: solid #ffb700;
-}
-
-.big-bottom-right {
-  height: 200px;
-  width: 200px;
-  background-image: url(./images/Investing-in-innovations-key-to-transforming-African-food-systems-2021-1.jpg);
-  background-position: center;
-  background-size:cover;
-  border-top-left-radius: 2%;
-  border-top-right-radius: 2%;
-  border-bottom-right-radius: 2%;
-position: absolute;
-right: 25%;
-bottom: 10%;
-border: solid #ffb700;
+  margin: 20px;
 }
