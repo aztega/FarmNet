@@ -179,6 +179,7 @@ span {
 .section-head, h2, p {
   text-align: center;
 margin: 20px auto;
+padding: 10px;
 }
 
 .section-head h2 {
@@ -190,10 +191,11 @@ margin: 20px auto;
 }
 .steps {
   display: flex;
-  justify-content: space-evenly;
+  justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
   gap: 5px;
+  margin: 20px;
 
 
 }
@@ -240,7 +242,7 @@ margin: 20px auto;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
- margin: 20px 16px;
+ margin: 20px auto;
 }
 
 .left-info {
@@ -256,7 +258,7 @@ margin: 20px auto;
 }
 
 .third-section p {
-  max-width: 600px;
+  width: 500px;
   text-align: left;
   font-size: 1.2rem;
   margin-left: 0px;
@@ -267,7 +269,7 @@ margin: 20px auto;
   justify-content: flex-start;
   gap: 10px;
   flex-wrap: wrap;
-  max-width: 500px;
+  width: 500px;
   margin-bottom: 10px;
 }
 
